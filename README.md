@@ -17,14 +17,73 @@ Note: This will impact Vite dev & build performances.
 
 If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
 
-```js
 export default defineConfig([
   globalIgnores(['dist']),
   {
     files: ['**/*.{ts,tsx}'],
     extends: [
       // Other configs...
+# Client React Optimization agent
 
+This project is a React.js application that uses a public API to display optimized data for a commercial flight. The user must first fill in the data so that it can be optimized.
+
+## Table of Contents
+
+* [Built With](#built-with)
+* [Getting Started](#getting-started)
+* [Project Structure](#project-Structure)
+* [Contact](#contact)
+
+## Built With
+
+* [React](https://react.dev/)
+* [TypeScript](https://www.typescriptlang.org/)
+* [JSX](https://react.dev/learn/writing-markup-with-jsx)
+* [chart, moment, papaparse, react, react-chartjs-2, react-dom,react-papaparse, react-router-dom, tailwindcss]
+
+### Prerequisites
+
+* npm or yarn
+* Node.js (or specify version)
+
+
+### Installation
+
+1. Clone the repo
+   ///sh
+   git clone https://github.com/ffernando1645/clientairlineagent.git
+2. cd my-react-project
+   npm install
+   npm install vite
+   npm install tailwindcss
+   npm install tailwindcss @tailwindcss/vite
+   # or using yarn
+   # yarn install
+   Usage
+
+   To start the application in development mode:
+
+   npm run dev
+  
+### Project Structure
+
+clientairlineagent/
+│
+├── public/         # Static files
+├── src/            # Source code
+│   ├── components/ # React components
+│   ├── entity/     # data structures
+│   ├── style/      # CSS styles
+│   ├── App.js      # Main component
+│   └── index.js    # Entry point
+├── package.json    # Dependencies and scripts
+└── README.md       # Documentation
+   
+### Contact
+
+	Luis Fernando Fernandez Claros
+	starrolando@gmail.com
+	GitHubName: ffernando1645
       // Remove tseslint.configs.recommended and replace with this
       tseslint.configs.recommendedTypeChecked,
       // Alternatively, use this for stricter rules
